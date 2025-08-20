@@ -3,7 +3,7 @@ name:                mockio-cmds-inetutils
 -- PVP summary:      +-+------- breaking API changes
 --                   | | +----- non-breaking API additions
 --                   | | | +--- code changes with no API change
-version:             1.0.0.0
+version:             1.0.0.1
 synopsis:            MockIO wrappers for inetutils cmds
 description:         MockIO wrappers for inetutils cmds
 cabal-version:       >= 1.10
@@ -20,9 +20,11 @@ library
   default-extensions: DeriveGeneric
                     , FlexibleContexts
                     , FlexibleInstances
+                    , ImportQualifiedPost
                     , LambdaCase
                     , NoImplicitPrelude
                     , OverloadedStrings
+                    , PatternSynonyms
                     , QuasiQuotes
                     , RankNTypes
                     , TemplateHaskell
@@ -32,15 +34,16 @@ library
 
   build-depends:      data-textual, lens, logging-effect, mtl, safe, text
 
-                    , base1t       >= 0.0.5.0
+                    , base1t       >= 0.0.6.0
                     , domainnames  >= 0.1.2.0
-                    , fpath        >= 1.3.2.0
+                    , fpath        >= 1.3.5.0
                     , log-plus     >= 0.0.4.4
-                    , mockio       >= 0.0.4.4
-                    , mockio-log   >= 0.1.2.0
-                    , mockio-plus  >= 0.3.12.0
-                    , monadio-plus >= 2.4.3.0
-                    , stdmain      >= 1.5.12.0
+                    , mockio       >= 0.0.6.0
+                    , mockio-log   >= 0.1.3.1
+                    , mockio-plus  >= 0.3.16.0
+                    , monadio-plus >= 2.6.0.0
+                    , more-unicode >= 0.0.23.0
+                    , stdmain      >= 1.6.3.2
 
   hs-source-dirs:      src
   default-language:    Haskell2010
