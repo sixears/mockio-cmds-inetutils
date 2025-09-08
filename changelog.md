@@ -1,3 +1,7 @@
+1.0.0.2 2025-09-08
+==================
+- update for Base1; specify type for overloaded string vs. ∈
+
 1.0.0.1 2024-08-20
 ==================
 - fix build to include path

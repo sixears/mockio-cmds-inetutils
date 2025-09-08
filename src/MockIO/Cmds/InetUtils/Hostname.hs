@@ -49,11 +49,6 @@ import MockIO.Process ( ꙩ )
 import MonadIO.Error.CreateProcError ( AsCreateProcError )
 import MonadIO.Error.ProcExitError   ( AsProcExitError )
 
--- more-unicode ------------------------
-
-import Data.MoreUnicode.Either  ( pattern 𝓡 )
-import Data.MoreUnicode.Maybe   ( pattern 𝓙 )
-
 -- mtl ---------------------------------
 
 import Control.Monad.Reader ( MonadReader, asks )
@@ -80,8 +75,9 @@ import MockIO.Cmds.InetUtils.Paths qualified as Paths
 --------------------------------------------------------------------------------
 
 chomp ∷ 𝕋 → 𝕋
-chomp = dropWhileEnd (\ c → c ∈ "\r\n")
+chomp = dropWhileEnd (\ c → c ∈ ("\r\n"∷𝕋))
 
+{-| result of calling `hostname --fqdn` (mock result is "myhost.foo.bar") -}
 hostname ∷ ∀ ε ρ μ .
            (MonadIO μ, HasDoMock ρ, MonadReader ρ μ,
             MonadLog (Log MockIOClass) μ,
