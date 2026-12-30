@@ -24,7 +24,7 @@ import Control.Lens.Getter ( view )
 
 -- log-plus ----------------------------
 
-import Log ( Log )
+import LogPlus ( Log )
 
 -- logging-effect ----------------------
 
